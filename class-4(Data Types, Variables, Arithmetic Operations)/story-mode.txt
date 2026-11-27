@@ -1,0 +1,2 @@
+** memory te data gulo সিকুয়েশিয়ালি  '১ বাইট' করে স্টোর হয়। 
+** 'n' bit processor eksathe 'n' bit data process korte pare. 
